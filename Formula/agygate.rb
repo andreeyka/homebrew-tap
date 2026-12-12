@@ -1,28 +1,28 @@
 class Agygate < Formula
   desc "Set up CLIProxyAPI, Orca, or Antigravity CLI from a refresh token"
   homepage "https://github.com/andreeyka/agygate"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/andreeyka/agygate/releases/download/v#{version}/agygate-v#{version}-darwin-arm64.tar.gz"
-      sha256 "754f19c1b6159ea4a8be2156a8e007774418ebd84366131b835ec86cf4a3583a"
+      sha256 "9190fb58adbfde702616b3fa1ad8a77eca8da25a139f906c48ff93658882525a"
     end
     on_intel do
       url "https://github.com/andreeyka/agygate/releases/download/v#{version}/agygate-v#{version}-darwin-amd64.tar.gz"
-      sha256 "c934fa85cedc0a8545afb0ffe4f44287a8bb68808bacee3b29b3d3185be4f65a"
+      sha256 "cce87243e2508619c28cb97d8b8f02c183286926a35f00d8b4e8983e7554a90b"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/andreeyka/agygate/releases/download/v#{version}/agygate-v#{version}-linux-arm64.tar.gz"
-      sha256 "425126753b04338e07f1eff0778df363bd67225c461574970886c67a54321e6e"
+      sha256 "93e4d536237cee3767ba9c97c18688393ec3d9d7bb681dbfbf6c94aa65d7a668"
     end
     on_intel do
       url "https://github.com/andreeyka/agygate/releases/download/v#{version}/agygate-v#{version}-linux-amd64.tar.gz"
-      sha256 "8124e42679d3e42c3748fcd5c9e28310604366f030f240bf20a8e3fe5c526c9a"
+      sha256 "7545a880ac1a0dd411405045e1012c74814da997a95c8f211c7de90a1ce82902"
     end
   end
 
